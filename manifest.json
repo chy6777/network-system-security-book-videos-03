@@ -1,0 +1,109 @@
+{
+  "project": "网络系统安全离线教材（多仓库分发）",
+  "owner": "chy6777",
+  "branch": "main",
+  "main_repo": "network-system-security-book",
+  "part_size_bytes": 47185920,
+  "total_source_files": 513,
+  "total_source_bytes": 1579289514,
+  "repositories": {
+    "network-system-security-book": {
+      "url": "https://github.com/chy6777/network-system-security-book",
+      "description": "《网络系统安全》离线图文教材主项目：全文/章节/习题/插图，附多仓库下载、单文件下载与大文件分片合并脚本（仅供个人学习，版权归原作者与出版社所有）",
+      "payload_files": 488,
+      "source_bytes": 90645674
+    },
+    "network-system-security-book-videos-01": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-01",
+      "description": "《网络系统安全》配套视频离线备份（第 1/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 6,
+      "source_bytes": 371096763
+    },
+    "network-system-security-book-videos-02": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-02",
+      "description": "《网络系统安全》配套视频离线备份（第 2/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 8,
+      "source_bytes": 373376436
+    },
+    "network-system-security-book-videos-03": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-03",
+      "description": "《网络系统安全》配套视频离线备份（第 3/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 5,
+      "source_bytes": 370921363
+    },
+    "network-system-security-book-videos-04": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-04",
+      "description": "《网络系统安全》配套视频离线备份（第 4/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 6,
+      "source_bytes": 373249278
+    }
+  },
+  "files": [
+    {
+      "path": "assets/videos/06-视频2-1-DES算法视频讲解-视频2-1-DES算法视频讲解.mp4",
+      "size": 118390942,
+      "sha256": "eb3e120c042e7de7a80d4d11205dd9411cb0a722de1e997f4190eebd8c90bd18",
+      "repo": "network-system-security-book-videos-03",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/06-视频2-1-DES算法视频讲解-视频2-1-DES算法视频讲解.mp4.part001",
+        "payload/assets/videos/06-视频2-1-DES算法视频讲解-视频2-1-DES算法视频讲解.mp4.part002",
+        "payload/assets/videos/06-视频2-1-DES算法视频讲解-视频2-1-DES算法视频讲解.mp4.part003"
+      ],
+      "part_sha256": [
+        "4bf7f82c2bbd43a4ec0e47a67400f4d44333571af4abafcea63d0a2b3883061b",
+        "a4119c9b04b81baf32b81f8438be51a877d6460636a612906be28a205bfb6a9c",
+        "c16a474af78e1f34137efaf4bdbf45091778a90580e92d43fa08e53a7c7f32a9"
+      ]
+    },
+    {
+      "path": "assets/videos/10-视频4-2-MAC地址欺骗攻击示例动画-视频4-2-MAC地址欺骗攻击示例动画.mp4",
+      "size": 4247934,
+      "sha256": "a60c102faf1cd9af9a8fbcf5f6871f0fefa1eb16e6cf4aef15ad931a88617e91",
+      "repo": "network-system-security-book-videos-03",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/10-视频4-2-MAC地址欺骗攻击示例动画-视频4-2-MAC地址欺骗攻击示例动画.mp4"
+    },
+    {
+      "path": "assets/videos/11-视频4-3-DHCP欺骗攻击示例动画-视频4-3-DHCP欺骗攻击示例动画.mp4",
+      "size": 6839845,
+      "sha256": "8dfd831f9808b915f87933a2ac29a80c4407888bb738e8e84aca37538a0f8adb",
+      "repo": "network-system-security-book-videos-03",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/11-视频4-3-DHCP欺骗攻击示例动画-视频4-3-DHCP欺骗攻击示例动画.mp4"
+    },
+    {
+      "path": "assets/videos/17-视频5-3-TLS握手协议的工作过程动画-视频5-3-TLS握手协议的工作过程动.mp4",
+      "size": 3749646,
+      "sha256": "ad46db7c773bfe35b1d4a6bc778188f6650c4742aeeeac602d9c710a2c62910d",
+      "repo": "network-system-security-book-videos-03",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/17-视频5-3-TLS握手协议的工作过程动画-视频5-3-TLS握手协议的工作过程动.mp4"
+    },
+    {
+      "path": "assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4",
+      "size": 237692996,
+      "sha256": "3e342411d26e041c5b478edc8e839e468b615e403808d3d645bc44f60b54a03a",
+      "repo": "network-system-security-book-videos-03",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4.part001",
+        "payload/assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4.part002",
+        "payload/assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4.part003",
+        "payload/assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4.part004",
+        "payload/assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4.part005",
+        "payload/assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4.part006"
+      ],
+      "part_sha256": [
+        "1526f9bbd79e4daa9bd071131ed40cac398c51a34829e5cdeb0746a7d6cb1792",
+        "b3f8708790385d878c87caacad38a3171ccd0ddfb5e06f946bced743c6e34e96",
+        "21e5ed17d552212ff27b3fc35a1fa484c3f33b5da4c5fbcf6a9ea8b8b90e2eac",
+        "77b04caf9731fad61a04f9a1703ce7bc126410f6e036ddf6472e1df7bbdbd266",
+        "c2cda37583089652bb948489ce38a130ffefe29019cff9f2853be9b496ab5c88",
+        "d2ccf73903dc32443ebfa6780e76f6f33621c0761e0687920383becbc17e1c16"
+      ]
+    }
+  ]
+}
